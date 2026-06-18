@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "total": 19,
+    "active": 19,
+    "instock": 1,
+    "withdate": 17
+  },
+  "programs": [
+    {
+      "name": "まち化石探検隊",
+      "fullname": "まち化石探検隊｜横浜みなとみらいで太古の海の化石を探す親子の探究まち歩き",
+      "date": "6/19",
+      "price": 2500,
+      "available": 10,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/yokohama-machikaseki-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236099952947",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/608397_original.jpg?v=1781682160"
+    },
+    {
+      "name": "2泊3日 東京山側スペシャルサマーキャンプ",
+      "fullname": "2泊3日 東京山側スペシャルサマーキャンプ｜子どもだけの自然体験（あきる野市・秋川渓谷）",
+      "date": "7/22-24・8/1-3",
+      "price": 98000,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/summer-camp-2haku3nichi-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236100215091",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/517804_original.jpg?v=1781682169"
+    },
+    {
+      "name": "【全3回】親子で田んぼ体験",
+      "fullname": "【全3回】親子で田んぼ体験｜田植え・稲刈り・脱穀（あきる野市・秋川渓谷）",
+      "date": "6/20〜",
+      "price": 16500,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/tanbo-zen3kai-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236076622131",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/13_tambo_akiruno_2024_d7c54afd-ba97-4036-994f-cceaedde8914.webp?v=1781681513"
+    },
+    {
+      "name": "【夏の糸魚川探究3日間】自分で見つける宝石体験",
+      "fullname": "【夏の糸魚川探究3日間】自分で見つける宝石体験｜交通・宿泊費込み（東京駅集合解散）",
+      "date": "7/29-31",
+      "price": 110000,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/itoigawa-takaramono-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10235566129459",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/605428_original.jpg?v=1781672472"
+    },
+    {
+      "name": "夏の川遊び体験",
+      "fullname": "夏の川遊び体験｜秋川渓谷で飛び込み・川流れ・生きもの観察（親子・あきる野市）",
+      "date": "7/18・7/25",
+      "price": 9900,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/kawaasobi-akigawa-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10235666366771",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/02_kawaasobi.webp?v=1781672930"
+    },
+    {
+      "name": "夏の滝遊び体験",
+      "fullname": "夏の滝遊び体験｜秋川渓谷の秘境の滝で親子探究（あきる野市）",
+      "date": "6/20〜8月の土日祝",
+      "price": 8800,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/natsu-takiasobi-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236076753203",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/takiasobi2_v2.webp?v=1781681519"
+    },
+    {
+      "name": "夜の昆虫調査員体験",
+      "fullname": "夜の昆虫調査員体験｜新月のライトトラップ＆ホタル観察（親子・あきる野市）",
+      "date": "8/11・8/15",
+      "price": 8800,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/yoru-konchu-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236076785971",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/22_newmoon.webp?v=1781681520"
+    },
+    {
+      "name": "岩石標本作り体験",
+      "fullname": "岩石標本作り体験｜秋川の河原で地質を探究（親子・あきる野市）",
+      "date": "6/21・7/25・8/1",
+      "price": 13750,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/ganseki-hyohon-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236076884275",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/ganseki_d08.webp?v=1781681522"
+    },
+    {
+      "name": "川の生き物をキャッチ＆ウォッチ",
+      "fullname": "川の生き物をキャッチ＆ウォッチ｜秋川渓谷の清流ガサガサ親子体験（あきる野市）",
+      "date": "7/18・7/25",
+      "price": 8800,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/suichu-seibutsu-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236077080883",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/gasagasa_02_webp.webp?v=1781681530"
+    },
+    {
+      "name": "東京山側みちくさ化石塾 府中市・石の教室編",
+      "fullname": "東京山側みちくさ化石塾 府中市・石の教室編｜多摩川で化石と石を観察する親子自然体験（府中市・多摩川）",
+      "date": "6/22",
+      "price": 3000,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/fuchu-kaseki-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236100149555",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/609835_original.jpg?v=1781682167"
+    },
+    {
+      "name": "森のガーディアン体験 ホタル編",
+      "fullname": "森のガーディアン体験 ホタル編｜秋川渓谷で親子のホタル観察＆自然体験（あきる野市）",
+      "date": "6/20・6/21・6/27",
+      "price": 9900,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/morino-guardian-hotaru-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236076327219",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/hotatu_webp_02.webp?v=1781681505"
+    },
+    {
+      "name": "武蔵御嶽神社 夜参り",
+      "fullname": "武蔵御嶽神社 夜参り｜太々神楽と御師の宿坊体験（青梅市・御岳山）",
+      "date": "",
+      "price": 14800,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/mitake-yomairi-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236100411699",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/608644_original.jpg?v=1781682176"
+    },
+    {
+      "name": "気仙沼シャークアドベンチャー",
+      "fullname": "気仙沼シャークアドベンチャー｜サメ解体見学・剥製づくり親子探究プログラム（宮城県・気仙沼／1泊2日）",
+      "date": "10/3-4・10/10-11",
+      "price": 58000,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/kesennuma-shark-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236100378931",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/607537_original.jpg?v=1781682176"
+    },
+    {
+      "name": "清流のニジマス釣り体験",
+      "fullname": "清流のニジマス釣り体験｜釣って捌いて竹串焼き（親子・あきる野市 秋川渓谷）",
+      "date": "7/12",
+      "price": 18700,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/nijimasu-tsuri-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236076818739",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/nijimasu_webp_02.webp?v=1781681520"
+    },
+    {
+      "name": "秋川渓谷リバートレッキング",
+      "fullname": "秋川渓谷リバートレッキング｜滝・川流れ・生きもの探究 親子自然体験（あきる野市）",
+      "date": "",
+      "price": 7800,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/akigawa-river-trekking-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236100510003",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/529068_original.jpg?v=1781682178"
+    },
+    {
+      "name": "竹いかだ作り＆川下り体験",
+      "fullname": "竹いかだ作り＆川下り体験｜親子で挑むサバイバルクラフト（あきる野市・秋川渓谷）",
+      "date": "7/12",
+      "price": 8800,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/ikada-zukuri-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236076392755",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/76_raft.webp?v=1781681506"
+    },
+    {
+      "name": "縄文遺跡ラボ潜入＆勾玉づくり",
+      "fullname": "縄文遺跡ラボ潜入＆勾玉づくり｜火山と地層を親子で探究する2日間（北海道厚真町）",
+      "date": "7/18-19",
+      "price": 68000,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/atsuma-jomon-kazan-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236100280627",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/603139_original.jpg?v=1781682172"
+    },
+    {
+      "name": "親子で水辺の生き物調査隊",
+      "fullname": "親子で水辺の生き物調査隊｜釣りのプロと川あそび・自然体験（北海道厚真町）",
+      "date": "7/11",
+      "price": 3800,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/atsuma-mizube-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10236100051251",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/605518_original.jpg?v=1781682163"
+    },
+    {
+      "name": "親子で田植え体験",
+      "fullname": "親子で田植え体験｜あきる野・秋川の田んぼで泥んこ＆生きもの探し（東京山側DMC）",
+      "date": "6/20・6/21・6/28",
+      "price": 6600,
+      "available": 0,
+      "status": "ACTIVE",
+      "storeUrl": "https://mt-tokyo.com/products/taue-akiruno-taiken",
+      "adminUrl": "https://admin.shopify.com/store/tokyo-yamagawa-dmc/products/10235932934451",
+      "image": "https://cdn.shopify.com/s/files/1/0853/3570/3859/files/02_tambo_akiruno_2026.webp?v=1781678559"
+    }
+  ],
+  "generated": "2026-06-18"
+}

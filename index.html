@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東京山側DMC｜体験プログラム 運営ダッシュボード</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1e3a5f; --teal:#0891b2; --amber:#f59e0b;
+    --bg:#f4f6fb; --card:#ffffff; --line:#e2e8f0;
+    --text:#1e293b; --muted:#64748b; --faint:#94a3b8;
+    --green:#16a34a; --green-bg:#dcfce7; --gray:#64748b; --gray-bg:#f1f5f9;
+    --red:#dc2626; --red-bg:#fee2e2;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Sans JP',sans-serif;line-height:1.6;}
+  .wrap{max-width:1040px;margin:0 auto;padding:28px 20px 60px;}
+  header{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-bottom:6px;}
+  h1{font-size:22px;font-weight:700;color:var(--navy);margin:0;}
+  .sub{font-size:13px;color:var(--muted);}
+  .badge{display:inline-block;background:var(--navy);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:.04em;}
+  .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0 10px;}
+  .metric{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;}
+  .metric .lbl{font-size:13px;color:var(--muted);}
+  .metric .num{font-size:28px;font-weight:700;color:var(--navy);line-height:1.2;}
+  .metric .num.amber{color:var(--amber);}
+  .toolbar{display:flex;gap:10px;align-items:center;margin:18px 0 12px;flex-wrap:wrap;}
+  .toolbar input{flex:1;min-width:200px;height:40px;border:1px solid var(--line);border-radius:10px;padding:0 14px;font-size:14px;font-family:inherit;}
+  .toolbar .filt{font-size:13px;color:var(--muted);}
+  .toolbar button{height:34px;padding:0 12px;border:1px solid var(--line);background:#fff;border-radius:8px;font-size:13px;font-family:inherit;cursor:pointer;color:var(--text);}
+  .toolbar button.on{background:var(--navy);color:#fff;border-color:var(--navy);}
+  .row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;display:grid;grid-template-columns:1fr auto;gap:10px 16px;align-items:center;}
+  .row .main{min-width:0;}
+  .row .name{font-weight:500;font-size:15px;color:var(--navy);}
+  .row .meta{font-size:13px;color:var(--muted);margin-top:2px;display:flex;gap:14px;flex-wrap:wrap;}
+  .row .meta i{color:var(--faint);margin-right:4px;}
+  .right{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end;}
+  .pill{font-size:12px;font-weight:700;padding:4px 11px;border-radius:8px;white-space:nowrap;}
+  .pill.stock{background:var(--green-bg);color:var(--green);}
+  .pill.out{background:var(--gray-bg);color:var(--gray);}
+  .pill.draft{background:var(--red-bg);color:var(--red);}
+  .lnk{font-size:13px;text-decoration:none;color:var(--teal);border:1px solid var(--line);padding:5px 10px;border-radius:8px;white-space:nowrap;}
+  .lnk:hover{background:#f0f9ff;}
+  .lnk i{margin-right:4px;}
+  .note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:10px;padding:14px 18px;margin-top:20px;font-size:13px;color:var(--muted);line-height:1.7;}
+  .note b{color:var(--navy);}
+  footer{margin-top:24px;font-size:12px;color:var(--faint);text-align:center;}
+  @media(max-width:680px){.metrics{grid-template-columns:repeat(2,1fr);}.row{grid-template-columns:1fr;}.right{justify-content:flex-start;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>体験プログラム 運営ダッシュボード</h1>
+      <div class="sub">株式会社東京山側DMC ／ 自社販売（mt-tokyo.com）</div>
+    </div>
+    <div style="text-align:right;">
+      <span class="badge"><i class="fa-solid fa-database"></i> 実データ（Shopify）</span>
+      <div class="sub" id="gen" style="margin-top:6px;"></div>
+    </div>
+  </header>
+
+  <div class="metrics" id="metrics"></div>
+
+  <div class="toolbar">
+    <input id="q" type="text" placeholder="プログラム名で絞り込み…">
+    <span class="filt">表示：</span>
+    <button data-f="all" class="on">すべて</button>
+    <button data-f="stock">在庫あり</button>
+    <button data-f="dated">開催日あり</button>
+  </div>
+
+  <div id="list"></div>
+
+  <div class="note">
+    <b>このダッシュボードについて</b>：徳満さんのShopifyから取得した<b>実データ</b>（商品・在庫・開催日・価格・公開状態）を表示しています。第三者アプリは未使用＝<b>Shopify＋自前スクリプト＋Claude</b>のみ。<br>
+    ・<b>予約数／参加者一覧</b>は、Shopify連携アプリの権限に <code>read_orders</code> を足せばこの画面に差し込めます（現在のトークンは商品・在庫の権限のみ）。<br>
+    ・<b>枠分け（aini/gifte/自社）</b>は、注文連携後に各回の予約から自動集計、または手入力フィールドで管理できます。<br>
+    ・<b>更新</b>：<code>fetch_data.sh</code> を再実行して <code>data.json</code> を更新→commitすれば最新化（定期ジョブで無人化も可）。<br>
+    ・公開GitHub Pagesのため<b>個人情報は載せていません</b>（本番は限定公開も可）。
+  </div>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+let DATA = null, filter = 'all', query = '';
+const yen = n => '¥' + (n||0).toLocaleString('ja-JP');
+
+function render(){
+  if(!DATA) return;
+  const m = DATA.meta;
+  document.getElementById('gen').textContent = '取得日 ' + (DATA.generated||'');
+  document.getElementById('metrics').innerHTML = `
+    <div class="metric"><div class="lbl">商品数</div><div class="num">${m.total}</div></div>
+    <div class="metric"><div class="lbl">公開中</div><div class="num">${m.active}</div></div>
+    <div class="metric"><div class="lbl">在庫あり</div><div class="num amber">${m.instock}</div></div>
+    <div class="metric"><div class="lbl">開催日 設定済み</div><div class="num">${m.withdate}</div></div>`;
+
+  let rows = DATA.programs.filter(p=>{
+    if(filter==='stock' && !(p.available>0)) return false;
+    if(filter==='dated' && !p.date) return false;
+    if(query && !(p.name+p.fullname).toLowerCase().includes(query.toLowerCase())) return false;
+    return true;
+  });
+
+  document.getElementById('list').innerHTML = rows.map(p=>{
+    const inStock = (p.available||0) > 0;
+    const stockPill = inStock
+      ? `<span class="pill stock">在庫 ${p.available}</span>`
+      : `<span class="pill out">SOLD OUT</span>`;
+    const statePill = p.status==='ACTIVE'
+      ? '' : `<span class="pill draft">非公開</span>`;
+    return `<div class="row">
+      <div class="main">
+        <div class="name">${p.name}</div>
+        <div class="meta">
+          <span><i class="fa-regular fa-calendar"></i>${p.date||'日付なし'}</span>
+          <span><i class="fa-solid fa-yen-sign"></i>${(p.price||0).toLocaleString('ja-JP')}</span>
+        </div>
+      </div>
+      <div class="right">
+        ${statePill}${stockPill}
+        <a class="lnk" href="${p.storeUrl}" target="_blank" rel="noopener"><i class="fa-solid fa-store"></i>店頭</a>
+        <a class="lnk" href="${p.adminUrl}" target="_blank" rel="noopener"><i class="fa-solid fa-gear"></i>管理</a>
+      </div>
+    </div>`;
+  }).join('') || '<div class="sub" style="padding:20px;text-align:center;">該当なし</div>';
+
+  document.getElementById('foot').textContent = `表示 ${rows.length} / 全 ${DATA.programs.length} 件　・　東京山側DMC 体験プログラム運営ダッシュボード`;
+}
+
+document.getElementById('q').addEventListener('input', e=>{query=e.target.value;render();});
+document.querySelectorAll('.toolbar button').forEach(b=>{
+  b.addEventListener('click', ()=>{
+    document.querySelectorAll('.toolbar button').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on'); filter=b.dataset.f; render();
+  });
+});
+
+fetch('./data.json?_=' + Date.now())
+  .then(r=>r.json()).then(d=>{DATA=d;render();})
+  .catch(()=>{document.getElementById('list').innerHTML='<div class="note">data.json を読み込めませんでした。</div>';});
+</script>
+</body>
+</html>
